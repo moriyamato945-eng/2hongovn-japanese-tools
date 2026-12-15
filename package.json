@@ -1,0 +1,45 @@
+{
+  "bin": {
+    "japanese-tools": "./bin/japanese-tools.js"
+  },
+  "description": "Dependency-free Japanese subtitle, furigana, phrase-segmentation, and verb-conjugation utilities.",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "README.md",
+    "README.vi.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "japanese",
+    "subtitles",
+    "srt",
+    "webvtt",
+    "furigana",
+    "conjugation",
+    "phrase-segmentation"
+  ],
+  "license": "MIT",
+  "name": "2hongovn-japanese-tools",
+  "scripts": {
+    "check": "node --check src/index.js && node --check bin/japanese-tools.js && node --test",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moriyamato945-eng/2hongovn-japanese-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moriyamato945-eng/2hongovn-japanese-tools/issues"
+  },
+  "homepage": "https://github.com/moriyamato945-eng/2hongovn-japanese-tools#readme"
+}
